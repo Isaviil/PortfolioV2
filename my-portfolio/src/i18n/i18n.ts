@@ -1,6 +1,6 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
-import imgCart from "../assets/images/exampleCart.png";
+import Gallery from "../assets/images/strigger.png";
 import imgShop from "../assets/images/exampleShop.png";
 import imgMiniThesis from "../assets/images/mini_proyecto_003.png";
 
@@ -16,7 +16,7 @@ const resources = {
       hero: {
         intro: "Hi! I am",
         name: "Isaac Villafuerte",
-        desc: "Frontend Developer | Full-Stack Experience",
+        desc: "Web and Software Developer",
       },
       aboutMe: {
         mainTitle: "A little bit about me",
@@ -24,21 +24,21 @@ const resources = {
           {
             title: "Beginnings",
             desc: [
-              "My interest in programming started at my previous job, driven by a curiosity about web development.",
-              "That curiosity led me to explore both frontend and backend development, eventually turning programming into my career.",
+              "It all started in my free time with a Hello World tutorial on YouTube.",
+              "That initial search led me to explore web development and eventually turn programming into my career.",
             ],
           },
           {
             title: "Present",
             desc: [
-              "I completed my Software Development studies at Cibertec and am currently in the process of obtaining my degree.",
-              "I develop ERP systems, which has allowed me to strengthen my TypeScript skills, apply a modular approach, and build custom solutions tailored to client needs.",
+              "I finished my Software Development studies at Cibertec and am currently in the process of getting my degree.",
+              "I build modular ERP systems with TypeScript and tailor them to what each client asks for.",
             ],
           },
           {
             title: "Fun Facts",
             desc: [
-              "My favorite hobby is swimming, especially during the summer. I tried swimming once in winter; never again.",
+              "My favorite hobby is swimming, especially during the summer. I tried swimming once in winter, never again.",
               "Writing plain JavaScript without TypeScript feels weird to me now.",
               "Souls-like games stress me out quite a bit, but I love them.",
             ],
@@ -92,10 +92,10 @@ const resources = {
               "React Hook Form",
               "Axios",
             ],
-            title: "Sales Management System",
+            title: "Axon System",
             description: [
-              "• Web-based sales management system designed for small businesses.",
-              "• Developed as part of my academic thesis project. Currently in development.",
+              "• Web-based sales management system for small businesses.",
+              "• Developed as part of my thesis.",
               "• Includes authentication, product and customer management, and sales reports.",
             ],
             github: "https://github.com/Isaviil/sistema-gestion-ventas",
@@ -123,25 +123,15 @@ const resources = {
               "https://next-shop-alyuog2lt-isaacs-projects-8d680544.vercel.app/",
           },
           {
-            img: imgCart,
-            tech: [
-              "Next.js",
-              "React",
-              "Typescript",
-              "NextAuth",
-              "SCSS",
-              "Prisma",
-              "Supabase",
-            ],
-            title: "Worklink",
+            img: Gallery,
+            tech: ["React", "TypeScript", "SCSS", "Tailwind", "GSAP"],
+            title: "Simple Gallery",
             description: [
-              "• Demo project for user profile simulation.",
-              "• Includes sign-up, login, and image gallery.",
-              "• Content can be viewed without logging in.",
+              "• Unsplash-style gallery I started as an early React practice and finished later on.",
+              "• Built to experiment with ScrollTrigger and Parallax effects using GSAP.",
             ],
-            github: "https://github.com/Isaviil/WorkLink",
-            imgClick:
-              "https://work-link-s1zz-67eio3tea-isaacs-projects-8d680544.vercel.app/",
+            github: "https://github.com/Isaviil/Galeria-parallax",
+            imgClick: "https://isaviil.github.io/Galeria-parallax/",
           },
         ],
       },
@@ -174,7 +164,7 @@ const resources = {
       hero: {
         intro: "Hola! Soy",
         name: "Isaac Villafuerte",
-        desc: "Desarrollador Frontend | Experiencia Full-Stack",
+        desc: "Desarrollador web y de software",
       },
       aboutMe: {
         mainTitle: "Un poco sobre mí",
@@ -182,22 +172,22 @@ const resources = {
           {
             title: "Inicios",
             desc: [
-              "Mi interés por la programación comenzó en mi antiguo trabajo, por curiosidad de aprender a crear páginas web.",
-              "Esa búsqueda inicial me llevó a explorar el desarrollo frontend y backend, y eventualmente a convertir la programación en mi profesión.",
+              "Todo empezó en mis tiempos libres, con un primer tutorial de Hello World en YouTube.",
+              "Esa búsqueda inicial me llevó a explorar el desarrollo web y, con el tiempo, a convertir la programación en mi profesión.",
             ],
           },
           {
             title: "Actualmente",
             desc: [
-              "Culminé mis estudios de Computación e Informática en Cibertec y actualmente me encuentro en proceso de obtener mi título.",
-              "Desarrollo sistemas ERP, lo que me ha permitido consolidar el uso de TypeScript, aplicar un enfoque modular y diseñar soluciones a medida según los requerimientos del cliente.",
+              "Culminé mis estudios de Computación e Informática en Cibertec y me encuentro en proceso de obtener mi título.",
+              "Desarrollo sistemas ERP modulares con TypeScript y los adapto según lo solicitado por cada cliente.",
             ],
           },
           {
             title: "Curiosidades",
             desc: [
               "Mi hobby favorito es nadar, especialmente durante los veranos. Intenté nadar una vez en invierno; nunca más.",
-              "Se me hace extraño escribir código sin TypeScript.",
+              "Ya se me hace extraño escribir código sin TypeScript.",
               "Los juegos Souls-like me estresan bastante, pero me gustan.",
             ],
           },
@@ -252,11 +242,11 @@ const resources = {
               "React Hook Form",
               "Axios",
             ],
-            title: "Sistema de ventas",
+            title: "Sistema Axon  ",
             description: [
               "• Sistema web de gestión de ventas para pequeñas empresas.",
-              "• Desarrollado inicialmente como parte de mi tesis y actualmente en desarrollo.",
-              "• Incluye autenticación, gestión de productos, clientes y reportes de ventas",
+              "• Desarrollado como parte de mi tesis.",
+              "• Incluye autenticación, gestión de productos, clientes y reportes de ventas.",
             ],
             github: "https://github.com/Isaviil/sistema-gestion-ventas",
             imgClick: "https://sistema-gestion-ventas-r63a.vercel.app",
@@ -283,25 +273,15 @@ const resources = {
               "https://next-shop-alyuog2lt-isaacs-projects-8d680544.vercel.app/",
           },
           {
-            img: imgCart,
-            tech: [
-              "Next.js",
-              "React",
-              "Typescript",
-              "NextAuth",
-              "SCSS",
-              "Prisma",
-              "Supabase",
-            ],
-            title: "Worklink",
+            img: Gallery,
+            tech: ["React", "TypeScript", "SCSS", "Tailwind", "GSAP"],
+            title: "Galería simple",
             description: [
-              "• Ejercicio para simular perfiles de usuarios.",
-              "• Incluye registro, login y galería de imágenes.",
-              "• El contenido puede verse sin iniciar sesión.",
+              "• Galería estilo Unsplash que empecé como práctica en React y terminé tiempo después.",
+              "• Hecha para experimentar con ScrollTrigger y efectos Parallax usando GSAP.",
             ],
-            github: "https://github.com/Isaviil/WorkLink",
-            imgClick:
-              "https://work-link-s1zz-67eio3tea-isaacs-projects-8d680544.vercel.app/",
+            github: "https://github.com/Isaviil/Galeria-parallax",
+            imgClick: "https://isaviil.github.io/Galeria-parallax/",
           },
         ],
       },
